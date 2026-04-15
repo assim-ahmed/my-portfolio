@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  color: #0f172a;
+}
+
+html.dark {
+  color: #fff;
+}
+
+body {
+  @apply bg-slate-50 text-slate-950 transition-colors duration-300;
+}
+
+html.dark body {
+  @apply bg-slate-950 text-white;
+}
+
+html:not(.dark) body * {
+  color: #000 !important;
+}
+
+html.dark body * {
+  color: #fff !important;
+}
+
+html.dark ::placeholder {
+  color: #fff !important;
+  opacity: 1;
+}
+
+html:not(.dark) ::placeholder {
+  color: #000 !important;
+  opacity: 1;
+}
+
+/* Dark mode scrollbar */
+.dark::-webkit-scrollbar {
+  width: 12px;
+}
+
+.dark::-webkit-scrollbar-track {
+  background: #1e293b; /* slate-800 */
+}
+
+.dark::-webkit-scrollbar-thumb {
+  background: #64748b; /* slate-500 */
+  border-radius: 6px;
+}
+
+.dark::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* slate-400 */
+}
+
+.dark {
+  scrollbar-color: #64748b #1e293b; /* thumb track */
+}
+
+
+
+.surface-base {
+  @apply rounded-[2.25rem] border border-slate-200/70 bg-slate-50 text-slate-950 shadow-xl shadow-slate-900/10 backdrop-blur-xl transition-colors duration-300;
+}
+
+.surface-soft {
+  @apply rounded-3xl border border-slate-200/70 bg-slate-50/90 text-slate-950 shadow-sm shadow-slate-900/10 transition-colors duration-300;
+}
+
+.surface-faint {
+  @apply rounded-3xl border border-slate-200/70 bg-slate-50/70 text-slate-950 shadow-sm shadow-slate-900/10 transition-colors duration-300;
+}
+
+.dark .surface-base {
+  @apply border-white/10 bg-white/5 text-white shadow-black/10;
+}
+
+.dark .surface-soft {
+  @apply border-white/10 bg-white/6 text-white/70;
+}
+
+.dark .surface-faint {
+  @apply border-white/10 bg-white/5 text-white/70;
+}
