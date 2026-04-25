@@ -6,6 +6,7 @@ import slide2 from '../assets/hero-2.jpeg'
 import slide3 from '../assets/hero-3.jpeg'
 import slide4 from '../assets/hero-4.jpeg'
 import slide5 from '../assets/hero.png'
+import CV from '../assets/Assim_Ahmed_FullStack_CV_Updated.pdf'
 
 export default function Hero() {
   const left = useInViewOnce()
@@ -62,6 +63,15 @@ export default function Hero() {
             >
               شاهد اعمالي
               <ArrowLeft className="h-4.5 w-4.5 opacity-80" aria-hidden="true" />
+            </a>
+
+             <a
+              download
+              href={CV}
+              className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200/70 bg-slate-50/90 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-sm shadow-slate-900/10 transition-colors duration-200 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 dark:border-white/10 dark:bg-white/5 dark:text-white/90 dark:shadow-black/10 dark:hover:bg-white/10"
+            >
+               السيرة الذاتية
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-down-dash-icon lucide-arrow-big-down-dash"><path d="M14 8a1 1 0 0 1 1 1v2a1 1 0 0 0 1 1h3.293a.707.707 0 0 1 .5 1.207l-6.939 6.939a1.207 1.207 0 0 1-1.708 0l-6.94-6.94a.707.707 0 0 1 .5-1.206H8a1 1 0 0 0 1-1V9a1 1 0 0 1 1-1z"/><path d="M9 4h6"/></svg>
             </a>
           </div>
 

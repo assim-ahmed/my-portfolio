@@ -75,7 +75,7 @@ export default function Navbar({ theme, onToggleTheme }) {
       <div
         className={[
           'relative',
-          'bg-white/80 backdrop-blur-xl',
+          'bg-gray-300/80 backdrop-blur-xl',
           'border-b border-slate-200/70',
           'transition-shadow duration-300',
           scrolled ? 'shadow-lg shadow-slate-900/10' : 'shadow-none',
