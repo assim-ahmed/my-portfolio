@@ -19,7 +19,7 @@ export default function Hero() {
   useEffect(() => {
     const id = window.setInterval(() => {
       setActive((i) => (i + 1) % slides.length)
-    }, 100)
+    }, 2500)
     return () => window.clearInterval(id)
   }, [slides.length])
 
