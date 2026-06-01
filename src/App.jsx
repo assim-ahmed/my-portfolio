@@ -118,34 +118,7 @@ export default function App() {
             </div>
           </SectionShell>
 
-          <SectionShell id="work" title="اعمالي">
-            <div className="grid gap-4 md:grid-cols-3">
-              {[
-                { t: 'صفحة هبوط', d: 'تصميم حديث مع تأثيرات زجاجية وتدرجات ناعمة.' },
-                { t: 'لوحة تحكم', d: 'واجهات منظمة مع مكونات قابلة لإعادة الاستخدام.' },
-                { t: 'موقع شخصي', d: 'أداء عالي واستجابة ممتازة على مختلف الشاشات.' },
-              ].map((x, idx) => (
-                <article
-                  key={x.t}
-                  className={[
-                    'group surface-soft p-5',
-                    'transition-all duration-300 ease-out',
-                    'hover:-translate-y-0.5 hover:bg-slate-100/80 dark:hover:bg-white/[0.07]',
-                    idx === 0 ? 'delay-150' : idx === 1 ? 'delay-200' : 'delay-250',
-                  ].join(' ')}
-                >
-                  <h3 className="text-base font-black text-slate-950 dark:text-white">{x.t}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-white/70">{x.d}</p>
-                  <div className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-white/80 transition-colors group-hover:text-slate-950 dark:group-hover:text-white">
-                    عرض التفاصيل
-                    <span className="transition-transform duration-200 group-hover:-translate-x-0.5">
-                      ←
-                    </span>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </SectionShell>
+
 
           <SectionShell id="contact" title="تواصل معي">
             <div className="mt-4">

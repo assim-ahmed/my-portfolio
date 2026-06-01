@@ -1,23 +1,25 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useInViewOnce } from '../hooks/useInViewOnce.js'
 import { ArrowLeft, Mail } from 'lucide-react'
-import slide1 from '../assets/hero-1.jpeg'
-import slide2 from '../assets/hero-2.jpeg'
-import slide3 from '../assets/hero-3.jpeg'
-import slide4 from '../assets/hero-4.jpeg'
-import slide5 from '../assets/hero.png'
-import CV from '../assets/Assim_Ahmed_FullStack_CV_Updated.pdf'
+import slide2 from '../assets/heroImages/hero-2.webp'
+import slide3 from '../assets/heroImages/hero-3.webp'
+import slide4 from '../assets/heroImages/hero-4.webp'
+import slide5 from '../assets/heroImages/hero.png'
+import slide6 from '../assets/heroImages/hero-6.webp'
+import slide7 from '../assets/heroImages/hero-7.webp'
+import slide8 from '../assets/heroImages/hero-8.webp'
+import CV from '../assets/Assim_Ahmed_FullStack.pdf'
 
 export default function Hero() {
   const left = useInViewOnce()
   const right = useInViewOnce()
-  const slides = useMemo(() => [slide1, slide2, slide3,slide4,slide5], [])
+  const slides = useMemo(() => [slide2, slide3,slide4,slide5,slide6,slide7,slide8], [])
   const [active, setActive] = useState(0)
 
   useEffect(() => {
     const id = window.setInterval(() => {
       setActive((i) => (i + 1) % slides.length)
-    }, 2000)
+    }, 100)
     return () => window.clearInterval(id)
   }, [slides.length])
 
@@ -32,8 +34,8 @@ export default function Hero() {
             left.inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4',
           ].join(' ')}
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-slate-200/70 bg-slate-50/90 px-3 py-1 text-xs font-semibold text-slate-950 shadow-sm shadow-slate-900/10 dark:border-white/10 dark:bg-white/5 dark:text-white dark:shadow-black/10">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_0_4px_rgba(52,211,153,0.15)]" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-slate-200/70  px-3 py-1 text-xs font-semibold text-slate-950 shadow-sm shadow-slate-900/10 dark:border-white/10">
+            <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_0_4px_rgba(52,211,153,0.15)]"/>
             متاح لفرص عمل ومشاريع جديدة
           </div>
 
@@ -57,18 +59,11 @@ export default function Hero() {
               <Mail className="h-4.5 w-4.5" aria-hidden="true" />
               تواصل معي
             </a>
-            <a
-              href="#work"
-              className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200/70 bg-slate-50/90 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-sm shadow-slate-900/10 transition-colors duration-200 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 dark:border-white/10 dark:bg-white/5 dark:text-white/90 dark:shadow-black/10 dark:hover:bg-white/10"
-            >
-              شاهد اعمالي
-              <ArrowLeft className="h-4.5 w-4.5 opacity-80" aria-hidden="true" />
-            </a>
-
+            
              <a
               download
               href={CV}
-              className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200/70 bg-slate-50/90 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-sm shadow-slate-900/10 transition-colors duration-200 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 dark:border-white/10 dark:bg-white/5 dark:text-white/90 dark:shadow-black/10 dark:hover:bg-white/10"
+              className="inline-flex items-center justify-center gap-2 rounded-2xl bg-linear-to-br from-violet-500 to-fuchsia-500 px-5 py-3 text-sm font-extrabold text-white shadow-lg shadow-violet-500/25 ring-1 ring-white/10 transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 hover:shadow-violet-500/35 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70"
             >
                السيرة الذاتية
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-down-dash-icon lucide-arrow-big-down-dash"><path d="M14 8a1 1 0 0 1 1 1v2a1 1 0 0 0 1 1h3.293a.707.707 0 0 1 .5 1.207l-6.939 6.939a1.207 1.207 0 0 1-1.708 0l-6.94-6.94a.707.707 0 0 1 .5-1.206H8a1 1 0 0 0 1-1V9a1 1 0 0 1 1-1z"/><path d="M9 4h6"/></svg>

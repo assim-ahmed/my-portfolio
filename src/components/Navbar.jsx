@@ -5,7 +5,6 @@ const navItems = [
   { id: 'home', label: 'الرئيسية', href: '#home' },
   { id: 'about', label: 'عني', href: '#about' },
   { id: 'skills', label: 'المهارات التقنية', href: '#skills' },
-  { id: 'work', label: 'اعمالي', href: '#work' },
   { id: 'contact', label: 'تواصل معي', href: '#contact' },
   { id: 'follow', label: 'تابعني', href: '#follow' },
 ]
@@ -75,11 +74,11 @@ export default function Navbar({ theme, onToggleTheme }) {
       <div
         className={[
           'relative',
-          'bg-gray-300/80 backdrop-blur-xl',
+          'backdrop-blur-xl',
           'border-b border-slate-200/70',
           'transition-shadow duration-300',
           scrolled ? 'shadow-lg shadow-slate-900/10' : 'shadow-none',
-          'dark:bg-slate-950/40 dark:border-white/10 dark:shadow-black/10',
+          '',
         ].join(' ')}
       >
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6">
@@ -91,7 +90,7 @@ export default function Navbar({ theme, onToggleTheme }) {
             <span className="grid h-9 w-9 place-items-center rounded-2xl bg-linear-to-br from-violet-500/90 to-emerald-400/80 shadow-lg shadow-violet-500/20 ring-1 ring-white/10 transition-transform duration-300 group-hover:scale-[1.03]">
               <span className="text-sm font-extrabold text-white">ع</span>
             </span>
-            <span className="text-base font-extrabold tracking-tight text-white">
+            <span className="text-2xl font-extrabold tracking-tight text-white">
               عاصم احمد
             </span>
           </a>

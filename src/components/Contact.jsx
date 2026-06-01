@@ -125,9 +125,10 @@ export default function Contact({ theme }) {
     }
   }
 
-  const placeholderColor = theme === 'dark' ? 'placeholder:text-white/70' : 'placeholder:text-black'
+  const placeholderColor = 'placeholder:text-black' 
+  
   const inputBase =
-    'w-full rounded-2xl border border-slate-200/70 bg-slate-50/90 px-4 py-3 text-sm font-semibold text-slate-950 outline-none transition-all duration-200 dark:border-white/10 dark:bg-white/5 dark:text-white'
+    'w-full rounded-2xl border border-slate-200/70  px-4 py-3 text-sm font-semibold text-slate-950 outline-none transition-all duration-200 dark:border-white/10'
   const inputOk =
     'focus:border-violet-400/40 focus:ring-2 focus:ring-violet-400/20'
   const inputBad =
@@ -200,6 +201,7 @@ export default function Contact({ theme }) {
             <label htmlFor={ids.name} className="text-xs font-extrabold text-slate-700 dark:text-white/70">
               الاسم
             </label>
+
             <div className="relative mt-2">
               <User
                 className="pointer-events-none absolute right-4 top-1/2 h-4.5 w-4.5 -translate-y-1/2 text-slate-400 dark:text-white/45"
